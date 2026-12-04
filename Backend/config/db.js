@@ -3,6 +3,12 @@ import dotenv from "dotenv";
 
 dotenv.config();
 
+
+console.log(
+    "DATABASE_URL disponible :",
+    Boolean(process.env.DATABASE_URL)
+);
+
 const { Pool } = pg;
 
 const pool = process.env.DATABASE_URL

@@ -143,7 +143,7 @@ La notion de variant en framer :
 La notion de variant permet de definir plusieurs etat d'animation dans des objets. Puis de demander a un composant de passer 
 d'un etat a un autre (etat que j'ai defini).
 
-Imagine que tu veux animer une carte de produit dans ton site. Elle soit apparaitre progressiment puis 
+Imagine que tu veux animer une carte de produit dans ton site. Elle doit apparaitre progressiment puis 
 remonter au survol.
 
 Au lieu d'ecrire toutes les animations directement dans le composant. tu les regroupes dans variants.
